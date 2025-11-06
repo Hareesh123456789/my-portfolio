@@ -1,0 +1,55 @@
+/* Custom CSS for Makka Hareesh's Portfolio */
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    padding-top: 56px; /* Space for the fixed navbar */
+}
+
+/* Section Padding */
+section {
+    padding: 60px 0;
+}
+
+/* Hero Section specific styles (adjust to your preferred colors) */
+#home {
+    background-color: #007bff; /* Bootstrap Primary Blue */
+    background-image: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+}
+
+#home .display-1 {
+    font-size: 4.5rem;
+}
+
+/* Navbar styles */
+.navbar-brand {
+    font-weight: bold;
+    color: #fff !important;
+}
+
+/* Card Styles */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+}
+
+/* Button Styles */
+.btn-outline-light {
+    border-color: #fff;
+    color: #fff;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #007bff;
+}
+
+/* Project Badge Styling */
+.badge {
+    font-size: 0.9em;
+}

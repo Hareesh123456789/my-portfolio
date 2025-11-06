@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Detail | Smart Parking System (IoT)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"> 
+    <style>
+        /* Specific styling for the detail page */
+        .project-details-header {
+            background-color: #f8f9fa;
+            padding: 80px 0 40px;
+            border-bottom: 3px solid #007bff;
+        }
+        .screenshot-card {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="50">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="main-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">M. HAREEsH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="index.html#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="project-detail" class="py-5">
+        <div class="project-details-header">
+            <div class="container">
+                <a href="index.html#projects" class="btn btn-outline-primary mb-3"><i class="fas fa-arrow-left me-2"></i> Back to Projects</a>
+                <h1 class="display-3 fw-bold text-primary">Smart Parking System (IoT Prototype) 🅿️</h1>
+                <p class="lead">A simple, low-cost Internet of Things solution for real-time parking spot availability.</p>
+                <p class="badge bg-secondary me-2">IoT | Embedded Systems</p>
+                <p class="badge bg-secondary me-2">NodeMCU (ESP8266)</p>
+                <p class="badge bg-secondary">Blynk App</p>
+            </div>
+        </div>
+        
+        <div class="container mt-5">
+            <h2 class="mb-4">Project Aim and Mechanism</h2>
+            <div class="row">
+                <div class="col-lg-10">
+                    <p class="mb-3"><strong>Aim:</strong> To create a smart system that helps drivers find **empty parking spaces** easily and quickly using sensors and a mobile app. It shows **real-time parking availability** to save time and reduce traffic.</p>
+                    <p class="mb-4"><strong>Mechanism (Abstract):</strong> The system uses **IR sensors** to detect if a parking slot is occupied or free. The sensor data is then sent to a mobile app via the **NodeMCU (ESP8266) Wi-Fi module**. The mobile app displays which slots are available in real-time, making parking more convenient.</p>
+                </div>
+            </div>
+
+            <h2 class="mt-5 mb-4">Hardware & Software Stack</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Hardware Components:</h5>
+                    <ul>
+                        <li>**Microcontroller:** NodeMCU (ESP8266) Wi-Fi module</li>
+                        <li>**Sensing:** IR sensors</li>
+                        <li>**Connectivity:** Wi-Fi</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Software Requirements:</h5>
+                    <ul>
+                        <li>**Programming Language:** C / C++</li>
+                        <li>**IDE:** Arduino IDE</li>
+                        <li>**IoT Platform:** **Blynk App** (used for real-time parking display)</li>
+                        <li>**Operating System:** Windows 11</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 class="mt-5 mb-4">Prototype Setup and Demonstration</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card screenshot-card shadow-sm">
+                        <img src="aitam-1d.jpg" class="card-img-top" alt="Smart Parking Hardware Wiring" />
+                        <div class="card-body">
+                            <h6 class="card-title">Hardware Wiring and Mobile App Interface</h6>
+                            <p class="card-text small text-muted">A close-up view of the **NodeMCU (ESP8266)** wired to the IR sensors, which are taped to represent parking slots. The phone displays the Blynk App interface showing real-time slot availability (blue dots indicate free slots).</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card screenshot-card shadow-sm">
+                        <img src="aitam-1f.jpg" class="card-img-top" alt="IoT Project Team Photo" />
+                        <div class="card-body">
+                            <h6 class="card-title">Team Photo and Instructor</h6>
+                            <p class="card-text small text-muted">The team presenting the Smart Parking prototype during the Skill Enhanced Course-II workshop.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="mt-5 mb-4">Workshop & Education Context</h2>
+            <div class="row">
+                <div class="col-lg-12">
+                    <p>This work was completed during the **"Arduino Explorer Mastery Workshop"** (Skill Enhanced Course-II) conducted by the department of **CSE (AI & ML)**.</p>
+                    <ul>
+                        <li>**Institution:** Aditya Institute of Technology and Management (AITAM), Tekkali.</li>
+                        <li>**Course:** Arduino Explorer Mastery Workshop.</li>
+                        <li>**Academic Context:** First semester in the academic year 2024-2025.</li>
+                    </ul>
+                    <div class="text-center mt-4">
+                        <h6 class="text-muted">Workshop Certificate:</h6>
+                        <img src="aitam-1b.jpg" class="img-fluid" style="max-width: 500px;" alt="Arduino Explorer Mastery Certificate">
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Makka Hareesh. Built with 🐍 Python, 💻 Code, and ⚙️ Dedication.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

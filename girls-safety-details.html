@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Detail | Girls Safety System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"> 
+    <style>
+        /* Specific styling for the detail page */
+        .project-details-header {
+            background-color: #f8f9fa;
+            padding: 80px 0 40px;
+            border-bottom: 3px solid #007bff;
+        }
+        .screenshot-card {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="50">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="main-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">M. HAREEsH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="index.html#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="project-detail" class="py-5">
+        <div class="project-details-header">
+            <div class="container">
+                <a href="index.html#projects" class="btn btn-outline-primary mb-3"><i class="fas fa-arrow-left me-2"></i> Back to Projects</a>
+                <h1 class="display-3 fw-bold text-primary">Girls Safety System (Web Platform) 🚨</h1>
+                <p class="lead">A secure, full-stack application for instant emergency location sharing using the Twilio API.</p>
+                <p class="badge bg-secondary me-2">Python Full Stack</p>
+                <p class="badge bg-secondary me-2">Geolocation API</p>
+                <p class="badge bg-secondary">Twilio SMS Integration</p>
+            </div>
+        </div>
+        
+        <div class="container mt-5">
+            <h2 class="mb-4">Core Functionality: SOS Alert System</h2>
+            <div class="row">
+                <div class="col-lg-12">
+                    <p class="mb-3">This project addresses personal safety by providing a rapid, reliable way to send emergency alerts to trusted contacts.</p>
+                    
+                    <h5 class="mt-4">How the SOS System Works:</h5>
+                    <ol>
+                        <li>**User Authentication:** The user must be logged in for the system to function securely (login required).</li>
+                        <li>**SOS Trigger:** The user clicks the prominent red **'SOS' button**.</li>
+                        <li>**Location Retrieval:** The application uses the **Geolocation API** of the browser to fetch the user's precise real-time latitude and longitude.</li>
+                        <li>**Instant Alert:** The backend system (built with **Python**) then uses the **Twilio API** to immediately send an SMS alert containing the user's location coordinates and a direct map link to all saved emergency contacts.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <h2 class="mt-5 mb-4">Technical Stack & Implementation</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Frontend & Backend:</h5>
+                    <ul>
+                        <li>**Frontend:** HTML/CSS (Bootstrap) for a clean, responsive interface.</li>
+                        <li>**Backend:** **Python Full Stack** (Django/Flask recommended for this type of platform) for handling user sessions, database interactions, and API calls.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Key Integrations:</h5>
+                    <ul>
+                        <li>**External API:** **Twilio SMS Service** for reliable communication.</li>
+                        <li>**Web API:** **Geolocation API** for location accuracy.</li>
+                        <li>**Security:** Features include **user authentication** and secure contact management.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 class="mt-5 mb-4">Application Interface</h2>
+            <div class="row">
+                <div class="col-md-6 offset-md-3">
+                    <div class="card screenshot-card shadow-sm">
+                        <img src="girls_safety_homepage.png" class="card-img-top" alt="Girls Safety System Homepage Screenshot" />
+                        <div class="card-body">
+                            <h6 class="card-title">Emergency SOS Homepage</h6>
+                            <p class="card-text small text-muted">The central feature is the large, easy-to-access **SOS button** with a clear instruction: "Click SOS to share your location with saved emergency contacts (login required).".</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <h5 class="text-primary">Demonstration of Full Stack & API Proficiency:</h5>
+                <p>This project successfully integrates frontend JavaScript APIs (Geolocation) with secure backend logic (Python) and a third-party service (Twilio) to create a valuable, functioning tool.</p>
+                <a href="[Your GitHub URL for this project]" target="_blank" class="btn btn-dark mt-3"><i class="fab fa-github me-1"></i> View Code (If available)</a>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Makka Hareesh. Built with 🐍 Python, 💻 Code, and ⚙️ Dedication.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
